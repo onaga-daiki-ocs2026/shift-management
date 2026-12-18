@@ -3,7 +3,6 @@ import Layout from "../components/Layout";
 import { useEffect, useState } from "react";
 import { initLiff } from "../liff/liff";
 import api from "../api/api";
-import logo from "../assets/yayoi-logo.png";
 
 const STAFF_MENUS = [
 	{
@@ -82,9 +81,9 @@ function Home() {
 		<footer className="app-footer">
 			<div className="footer-bar" />
 			<div className="footer-logo-area">
-				<img src={logo} alt="やよい軒" className="footer-logo" />
+				<span className="footer-logo-text">シフト管理</span>
 			</div>
-			<p className="footer-copy">© 2026 やよい軒 JR森ノ宮店 | Developed by daiki</p>
+			<p className="footer-copy">© 2026 シフト管理 | Developed by daiki</p>
 		</footer>
 	);
 

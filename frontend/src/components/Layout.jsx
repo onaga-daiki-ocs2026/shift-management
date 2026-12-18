@@ -1,5 +1,4 @@
 import { Link, useLocation } from "react-router-dom";
-import logo from "../assets/yayoi-logo.png";
 import woodTexture from "../assets/mokume.png";
 
 const PAGE_TITLES = {
@@ -22,7 +21,7 @@ function Layout({ children, footer }) {
 		<div className="app">
 			<header className="app-header" style={{ backgroundImage: `url(${woodTexture})`, backgroundSize: "cover", backgroundPosition: "center" }}>
 				<div className="header-logo-area">
-					<img src={logo} alt="やよい軒" className="header-logo" />
+					<span className="header-logo-text">シフト管理</span>
 				</div>
 				{!isHome && (
 					<div className="header-top">

@@ -68,10 +68,14 @@ body {
 	border-image: linear-gradient(to right, #c0392b 50%, #4a7c59 50%) 1;
 }
 
-.header-logo {
+.header-logo-text {
+	display: flex;
+	align-items: center;
 	height: 40px;
-	width: auto;
-	object-fit: contain;
+	font-size: 24px;
+	font-weight: bold;
+	letter-spacing: 0.08em;
+	color: var(--brown);
 }
 
 .header-top {
@@ -144,10 +148,14 @@ body {
 	padding: 16px 16px 8px;
 }
 
-.footer-logo {
+.footer-logo-text {
+	display: flex;
+	align-items: center;
 	height: 32px;
-	width: auto;
-	object-fit: contain;
+	font-size: 20px;
+	font-weight: bold;
+	letter-spacing: 0.08em;
+	color: var(--brown);
 }
 
 .footer-copy {
@@ -1382,7 +1390,7 @@ body {
 }
 
 /* 日付見出しはベタ塗りの色帯（バナー）にして、外側カードの枠線とは
-   別の強い区切りとして視認できるようにする。平日はやよい軒の緑、
+   別の強い区切りとして視認できるようにする。平日はブランドカラーの緑、
    日曜/土曜は既存の赤/青を踏襲する */
 .day-section-title {
 	padding: 12px 16px;
