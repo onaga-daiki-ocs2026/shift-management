@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project overview
 
-飲食店（やよい軒 JR森ノ宮店）向けのLINE連携シフト管理Webアプリ。スタッフはLINE LIFF経由でログインし希望シフトを提出、管理者はガントチャート形式で確定シフトを作成してPDFで公開する。
+飲食店向けのLINE連携シフト管理Webアプリ。スタッフはLINE LIFF経由でログインし希望シフトを提出、管理者はガントチャート形式で確定シフトを作成してPDFで公開する。
 
 Monorepo with two independently deployed halves:
 - `frontend/` — React 19 + Vite SPA, deployed to Vercel
